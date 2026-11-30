@@ -263,3 +263,13 @@ If the source directory is empty, copy the original instructor ZIP into it. Do n
 ## 10. Change log
 
 - **2026-11-25:** Initial FSO handoff prepared on the FSO-assignment branch from Quasar. Recorded the user's successful creation and tree verification of C:\FSO\IDB-Lab1\{source,working,output}. No database import or SQL execution is claimed at this checkpoint.
+
+
+### 2026-11-30 — CHECKPOINT / follow-on database assignment preparation
+- Intent: Review the current assignment and relevant prior errors before execution; preserve existing coursework and keep detailed academic materials private.
+- State: Source analysis, requirement-to-evidence mapping, a key-insights document and a decision record were prepared in the authorized private workspace. Public branch history was reviewed; no historical dispatch was replayed.
+- Evidence classification: Documentation review is complete within the inspected scope. Historical runtime reports remain historical reports, not fresh host observations. No current database execution, performance measurement, diagram export, submission or grade is established by this checkpoint.
+- Key insights: Verify exact task literals independently of SQL validity; preserve required statement counts; distinguish generated drafts from live exports and submission receipts. Keep diagnostic checks separate from graded answers. MySQL DDL may implicitly commit, and an index alone does not prove a measured speed improvement.
+- Privacy: Assignment text, student-specific findings, private source links and detailed answer plans are intentionally omitted from this public record.
+- Next action: Inspect the existing lab connection, selected schema, server version and only the table definitions/indexes needed for the current task. Then prepare bounded SQL from actual schema and capture real results. Do not repeat import or prior mutations without evidence of need.
+- Research: https://dev.mysql.com/doc/refman/8.0/en/implicit-commit.html ; https://dev.mysql.com/doc/refman/8.0/en/information-functions.html ; https://dev.mysql.com/doc/refman/8.0/en/mysql-indexes.html
