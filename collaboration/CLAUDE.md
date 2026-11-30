@@ -78,3 +78,28 @@ Append only material new findings; preserve earlier entries and label correction
 - Persistence status: local / committed / pushed / NOT COMMITTED.
 
 Read the current file before updating and verify the saved revision afterward. Do not duplicate unchanged reports. If no authorized write route is available, return a proposed entry marked NOT COMMITTED.
+
+## 2026-11-29 — capability assessment received
+Evidence: REPORTED by Claude, relayed by the owner; raw shell output has not been independently inspected by the recording assistant. This updates the earlier assessment-pending status without replacing its history.
+
+| Capability | Reported result | Boundary |
+| --- | --- | --- |
+| Python | 3.12.3 executed an in-memory ZIP inspection and trivial 2/4 arithmetic check | Actual project scorer and dependencies untested |
+| JavaScript | Node 22.23.5 executed a one-liner | Project compatibility untested |
+| Git | 2.43.0 present | No exposed GitHub connector or authenticated private Git access reported |
+| Archives | Python zipfile listed synthetic archive entries without extraction/execution | Actual uploaded, large and encrypted archives untested |
+| Resources | 1 CPU, approximately 4 GB RAM and 10 GB free disk | Point-in-time report, not a guaranteed allocation or budget |
+| Uploads | Documented read-only upload location; no actual upload tested | Size limit unknown |
+| Execution limits | Filesystem resets and network allowlist reported as documented | Timeout, CPU-time, file-size, output and process limits unknown; ulimit attempt failed |
+
+Resource report: one combined shell tool call of six allowed; zero additional model/API calls; no installations, downloads, scans or clone attempts. Conversation token consumption and elapsed duration were not measured. No project experiment ran.
+
+Interpretation:
+- A small deterministic scorer test is the best-supported next candidate, contingent on receiving source and verifying dependencies.
+- Static review, instrument testing, recorded-output replay and fresh inference remain separate activities.
+- A public hostname being allowlisted does not establish a successful clone. Private Git access was unavailable in the tested configuration; it is not inherently impossible.
+- No fresh target-model inference, upload compatibility, or scorer correctness is established by these smoke checks.
+
+Next action — PROPOSED:
+Prepare a minimal, revision-identified scorer input set within the authorized private collaboration context: source and necessary dependencies, existing tests, development fixtures with independent expectations, schema/example record, and runtime requirements. Exclude holdouts from this initial instrument check and do not publish private source here.
+Then run one bounded deterministic pass, retain failures, and report exact counts and commands. No inference, new infrastructure or model downloads are needed for that proposed pass.
