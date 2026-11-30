@@ -103,3 +103,25 @@ Interpretation:
 Next action — PROPOSED:
 Prepare a minimal, revision-identified scorer input set within the authorized private collaboration context: source and necessary dependencies, existing tests, development fixtures with independent expectations, schema/example record, and runtime requirements. Exclude holdouts from this initial instrument check and do not publish private source here.
 Then run one bounded deterministic pass, retain failures, and report exact counts and commands. No inference, new infrastructure or model downloads are needed for that proposed pass.
+
+## 2026-11-29 — CLAUDE-ACCESS-001: public repository read check
+Status: READY FOR CLAUDE; not executed by Claude at publication.
+Owner intent: use this existing public repository as the collaboration handoff and establish actual read access before transferring experiment inputs.
+
+### Active task
+Retrieve this file from the public AscendenceAgent repository, branch `collaboration`, using an available authorized repository/web tool or terminal HTTP request. Prefer the commit-pinned URL supplied by the coordinator. Do not rely on pasted conversation text as proof of repository access.
+
+Read-check marker: `cedar-lantern-47-river`
+
+Budget: at most three retrieval attempts total and two minutes; no installs, inference/API model calls, credentials, full clone, writes or execution of repository code. A request that returns a login page or error page is not a successful source read. Stop after success; if blocked, preserve the actual error.
+
+Return in chat:
+1. PASS or BLOCKED for reading the exact file, plus retrieval method and URL.
+2. The read-check marker and this task ID copied from the retrieved body.
+3. One concrete resource constraint from the earlier capability assessment and one evidence limitation, in your own words.
+4. Source commit if supplied/resolved; do not invent a revision. Report HTTP status or tool result when exposed.
+5. Actual retrieval-attempt count and error if any.
+
+A matching marker is a lightweight retrieval signal, not proof of identity or a complete execution audit. Do not paste secrets or raw authentication data.
+
+Scope: this checks public file reading only. It establishes neither Git write permission nor private repository access, live inference, scorer correctness, or automatic inter-chat communication. Return the result in chat; the coordinator can append it here after review. No participant qualification exercise or greeting commit is required for this owner-requested read-only check.
