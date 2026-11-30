@@ -141,3 +141,57 @@ The returned resource constraint and evidence limitation agree with the source r
 Owner clarification: future handoffs are intended for the receiving model to interpret and execute. Use compact technical instructions with task, inputs/revision, constraints, acceptance checks and result fields. Omit conversational explanations aimed at the user and omit the literal "A.I to A.I" heading/signature. Preserve all essential uncertainty and evidence boundaries.
 
 Next: prepare the smallest revision-identified scorer input set in an authorized private transfer context. Public read access does not authorize publishing private source. Include necessary source/dependencies, existing tests, development fixtures and expectations, schema/example record and runtime requirements; exclude holdouts. Packet preparation and scorer execution remain NOT DONE. No additional access check is needed for the already-read public file.
+
+## ACTIVE DISPATCH — CLAUDE-EXEC-001
+Owner authorization, 2026-11-29: execute a bounded public-repository task in Claude's existing container and write its report back here using an already available authenticated route. This dispatch supersedes earlier read-only task limits for this operation only. Do not repeat CLAUDE-ACCESS-001.
+
+### Objective and success
+Complete one real read → execute → report → remote-readback cycle. Use the public application's dependency contract as the initial execution target; this is transport/runtime qualification for subsequent Laura collaboration, NOT a Laura intelligence experiment.
+
+Success is measured separately:
+- EXECUTION: native checks actually run against pinned source, with commands, outputs and counts.
+- FINDING: a reproducible, source-grounded mismatch is confirmed, or clearly report none found. A finding is not required to make the test valid.
+- WRITEBACK: a report-only commit exists remotely and its contents are read back successfully.
+- PRESERVATION: no existing report text or application source changed.
+Partial success is valid; an unavailable write route must not erase completed execution.
+
+### Inputs
+Repository: Dulskinator96/AscendenceAgent.
+Read these exact paths at revision c822599980b4e8a12b373b1ac87a0e3faa214215:
+- app/server.py
+- core/model.py
+- requirements.txt
+
+Retrieve file bytes using available tools. No inference endpoint or private source is needed. Record SHA-256 of each retrieved file. Use standard-library Python AST inspection so project dependencies need not be installed.
+
+### Execute
+1. Parse both Python sources using ast.parse. Record parse outcomes.
+2. Extract their direct import roots. Separate standard-library modules, local repository modules and third-party dependencies. State the import-to-package mapping used; do not assume all distributions share module names.
+3. Compare third-party direct imports with requirements.txt. List declared, undeclared and unresolved dependencies. Do not claim undeclared means absent from this container, or that an unused direct declaration is unnecessary across the whole application.
+4. Validate your comparison with three independently specified synthetic controls: a fully declared import, an undeclared third-party import, and a standard-library import. State expected results before running the controls. Report each actual result.
+5. Return a minimal proposed dependency correction if the evidence warrants it. Do not edit application source or requirements. Do not install or launch the app; AST/declaration checks are not a runtime boot test.
+
+Budget: 10 minutes, at most 12 tool calls, no paid APIs or model inference, installations, large downloads, background jobs or new infrastructure. Fetch only required files; use a shallow single-branch checkout only if a Git write route needs it. No private-repository access attempts. Keep temporary scripts local.
+
+### Write report
+The owner authorizes appending ONE section titled "CLAUDE-EXEC-001 REPORT" to collaboration/CLAUDE.md on the collaboration branch. Existing governing policy is unchanged; this is a narrow owner-directed exception to newcomer proposal-only handling for this one append.
+
+Use only an authenticated connector or Git credential mechanism already exposed and authorized in the session. Do not search for or print secrets, request tokens, forge identity, or bypass authentication. If no write tool or authenticated route is available, do not retry the earlier anonymous private clone. Return the complete report in chat marked WRITEBACK BLOCKED; execution should still proceed.
+
+Before writing, fetch the current branch head and file contents. If a report for this same execution already exists, do not duplicate it. Preserve all previous bytes and append the new result. Use a fresh blob SHA with the contents API, or a report-only Git commit with a normal non-force push. If the remote advances, re-read and reapply only your append once. No force pushes, main-branch writes, merges, workflow modifications or GitHub Actions triggers.
+
+After writing, read the exact remote commit/file and verify the appended report. Return the commit SHA and URL in chat; do not invent them or place a self-referential future commit hash in the report.
+
+### Report fields
+- Task, UTC timestamp, input revision and file SHA-256 values.
+- Environment/runtime version.
+- Exact executed command/script sufficient to reproduce; concise stdout/error summary.
+- Source parse checks passed/attempted; control checks passed/attempted.
+- Direct imports and declared/undeclared/unresolved mapping.
+- Confirmed finding and proposed correction, or none.
+- Elapsed time, tool calls and additional inference calls.
+- Limits: declaration audit only; no boot, deployment, live-model or Laura capability claim.
+- Execution and preservation status; writeback outcome separately in final response.
+- One next action.
+
+Use concise technical reporting. Do not add new files to the repository. The coordinator will inspect any returned report/commit and independently reproduce material findings before treating them as verified.
