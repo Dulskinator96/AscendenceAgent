@@ -1,5 +1,7 @@
 # FSO coordination — active task and AI handoff
 
+**Document deliverable policy:** [ADR-0004 — Document formatting and template preservation](../docs/adr/0004-document-format-preservation.md) is mandatory for instructor-supplied documents. Apply alongside [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md). This policy does not activate queued assignments.
+
 ## QUEUED — Lab 3 (owner-directed hold; not an active dispatch)
 
 [Lab 3 intake and continuity checkpoint](Lab3/IDB_Lab3_Key_Insights.md) records Activity 2.2, due December 2, 2026 at 23:59 EST, course weight 10%. Await explicit owner activation and the original worksheet. No research, SQL, setup, or assignment execution yet. Use [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md) when authorized. This queued item does not replace the existing Lab 2 closeout checkpoint.

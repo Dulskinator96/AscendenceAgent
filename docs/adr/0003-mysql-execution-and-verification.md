@@ -33,3 +33,8 @@ This ADR is the canonical reusable MySQL protocol for FSO-assignment. Lab-specif
 - Technical references: [MySQL information functions](https://dev.mysql.com/doc/refman/8.0/en/information-functions.html), [implicit commits](https://dev.mysql.com/doc/refman/8.0/en/implicit-commit.html), [foreign keys](https://dev.mysql.com/doc/refman/8.0/en/create-table-foreign-keys.html), [Workbench row limits](https://dev.mysql.com/doc/workbench/en/wb-sql-editor-toolbar.html), [Workbench export/import](https://dev.mysql.com/doc/workbench/en/wb-admin-export-import-management.html), [pattern matching](https://dev.mysql.com/doc/refman/8.0/en/pattern-matching.html). Apply to observed server version; documentation is not local runtime evidence.
 
 Latest Lab 2 independent checks and outstanding items are recorded only in the [case evidence](../../FSO/Lab2/IDB_Lab2_Key_Insights.md#2026-11-30--independent-closeout-audit). Do not rerun completed mutations.
+
+
+## Document-format gate
+
+For all instructor-supplied worksheets and final document deliverables, apply [ADR-0004 — Document formatting and template preservation](0004-document-format-preservation.md) as an independent acceptance gate in addition to SQL/content verification. Preserve the native source template; do not claim visual fidelity without comparing the original and actual final file.
