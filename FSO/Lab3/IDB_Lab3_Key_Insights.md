@@ -38,3 +38,12 @@ Ten graded questions, each worth 10% of the lab rubric. Full correctness is the 
 When the owner explicitly says to start Lab 3, first obtain and inspect the original IDBLab3.doc and applicable current instructor instructions; confirm the actual deliverables and map each question against the source. Then follow ADR-0003 and inspect the relevant live schema before any writes. No execution is authorized by reading this record. Do not mark completed or submit without evidence.
 
 **Current checkpoint:** intake recorded only. Research, preparation, execution, deliverable production, verification and submission remain NOT STARTED. Record subsequent case-specific findings and 5Ws here, with dated evidence, rather than scattering new logs. Next course activity shown: 2.4 — Second Normalization and Sub-Queries (not part of this lab intake).
+
+
+## Source received — intake addendum (owner hold remains in effect)
+
+Original worksheet IDBLab3.doc received and read (3 pages, 39,424 bytes, SHA-256 f61231d884a63390d759b14a4860ae701b94cf41ea57dc074aa0aba024d97b71). This supersedes only the earlier missing-source and unknown-deliverable statements. Original stays private and unchanged; no worksheet binary or verbatim course text is published.
+
+All ten numbered prompts are now available in the authorized worksheet. Scope in brief: Q1–Q2 baseline vehicle selection and grouped aggregation; Q3–Q5 four lookup tables, distinct population and unique name indexes; Q6–Q8 bridge-table structure, source indexes and joined population; Q9–Q10 normalized and source-based retrieval, with record-count comparison to Q1. Submission instruction: fill in the name and upload the completed original-format document. No SQL dump or diagram submission is specified in this worksheet; local preservation remains governed by ADR-0003.
+
+On activation, re-read the actual worksheet for exact identifiers, projections, constraints, counts and any ambiguous aggregate wording; the synopsis is not an answer specification. All ten questions remain NOT STARTED. No solution design, technical research, SQL, schema inspection, database changes or assignment execution performed. Await explicit owner instruction to start.
