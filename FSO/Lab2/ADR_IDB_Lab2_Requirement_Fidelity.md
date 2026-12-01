@@ -78,3 +78,25 @@ This approach adds a short preflight but avoids repeated setup and speculative c
 ## Execution access checkpoint
 
 The available desktop is a Linux cloud workspace. Its application inventory contains no MySQL Workbench, and no mysql or mysql-workbench executable was found. It does not expose the historical Windows lab connection. No SQL has been run on the student database. Next step: the operator runs the minimal read-only preflight in the existing Windows Workbench SQL editor; actual table definitions then unblock complete Q2/Q3 SQL and final worksheet answers.
+
+
+---
+
+## 2026-11-30 — execution evidence amendment
+
+Status: Q2–Q12 SQL execution observed via returned Workbench evidence; closeout remains conditional on backup/PDF/submission evidence. This supersedes the prior live-execution-pending status but preserves the original decision and preparation history. See [execution evidence, 5Ws and key insights](IDB_Lab2_Key_Insights.md#2026-11-30--lab-2-execution-closeout-and-next-ai-handoff-supersedes-preparation-only-statuses) for actual outcomes.
+
+### Accepted refinements
+
+1. Add a mandatory **pre-write state → single execution → postcondition** checkpoint for every non-idempotent mutation. A successful first run followed by a repeat created a duplicate order; scoped child-first recovery removed only the duplicate and verified retained items. Another repeated CREATE INDEX returned 1061 after success. Do not retry on uncertain completion. Inspect state first. No claim that the precise UI cause of repeat invocation is established.
+2. Keep the exact rubric answer separate from runtime guard and recovery statements. Four Q3 answer statements and two Q6 answer statements remain the written contract. Derive required literals from current source; neither a historical generated ID nor a previous lab value is a reusable default.
+3. Check the Workbench client row-limit setting before all-row queries. Q4/Q5 were initially capped at 1,000 each; removal exposed their actual complete counts. Runtime success and result completeness must be evaluated separately.
+4. Permit session-scoped safe-update adjustment only for the expressly required whole-table change, and restore the observed original value. Verify lookup, compatible FK columns and commit; preserve unrelated schema objects.
+5. Preserve real timing display and identical query/row counts. Q8/Q10 displayed 0.062/0.000 seconds for 260 rows. The latter is a display-resolution observation, not an exact zero, calculable speedup or proof of repeatable performance.
+6. Treat the backup, diagram, document, submission, and grade as separate acceptance gates. Local final Word file was signature/text inspected; actual pre-change backup and PDF not independently inspected. Do not promote unsupported statements in the document to evidence. Separate post-change backup is advisable but cannot prove Q0. Do not upload SQL dumps.
+7. For Q12, literal letters interpretation selected alphabetic REGEXP, result 1,800 rows observed; equivalence with LIKE and instructor preference remain unknown. Record this choice instead of implying both approaches were tested.
+8. Route future follow-up to the verified Quasar-derived FSO-assignment branch of AscendenceAgent, not the separate AscendenceAgent007 archive. Keep evidence public-safe; no raw data, credentials, private source files or LMS links. No merges.
+
+### Next action
+
+No replay of Q2–Q12. Verify local backup files and EER PDF, reconcile unsupported completion wording if needed, then student reviews and submits only required Word/PDF and captures receipt. For later labs, inspect current restored schema and source constraints before deriving commands. Actual general reliability, grade, and restore test remain unknown. Preserve this evidence as a historical case rather than an executable fixture.
