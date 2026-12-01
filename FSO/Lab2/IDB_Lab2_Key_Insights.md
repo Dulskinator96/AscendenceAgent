@@ -133,3 +133,71 @@ No message was sent to the instructor and no LMS submission was attempted.
 ## Owner-directed repository storage
 
 The owner subsequently explicitly requested both analysis Markdown files be stored in this repository. This version records that direction and omits private download links. It does not authorize publishing database dumps, credentials or raw student data. The current cloud desktop has no MySQL Workbench installation or connection to the historical Windows lab database; execution requires the existing Windows Workbench session and its returned evidence.
+
+
+---
+
+## 2026-11-30 — Lab 2 execution closeout and next-AI handoff (supersedes preparation-only statuses)
+
+**Status:** Workbench Q2–Q12 execution evidenced by operator-supplied Action Output/result screenshots, with two recovered execution errors. Completed legacy Word artifact inspected. Q0 backup and Q1 PDF still require artifact confirmation; submission and grade UNKNOWN. No repeat lab execution authorized. Times below are local EST (screenshots); exact current server version and workstation hostname were not recorded. The assistant is a coordinator, not a direct Windows/MySQL executor.
+
+### 5Ws
+
+| W | Record |
+|---|---|
+| Who | Student/operator ran MySQL Workbench on Windows; AI coordinator interpreted the instructor requirements, prepared bounded SQL and checked returned runtime evidence. Instructor/rubric is the acceptance authority, not the AI. |
+| What | IDB Activity 1.4 / Lab 2: backup, EER modeling, relational CRUD/joins, whole-table state update, referential integrity, indexing/timing, and suffix-pattern selection; prepare original-format Word and EER PDF. |
+| When | November 30, 2026; due 23:59 EST per supplied LMS text. Workbench action sequence observed roughly 20:05–20:27 EST; export/submission times not verified. |
+| Where | Repository AscendenceAgent, Quasar-derived FSO-assignment, FSO/Lab2. Local MySQL Workbench connection labeled Local instance MySQL80; selected lab schema example1512o. The operator reported a fresh workstation and restored the previous lab backup; do not infer it is the historical Quasar host. |
+| Why | Satisfy current academic requirements while preserving the prior database checkpoint and correcting the earlier exact-literal failure; retain evidence and reusable process improvements for later assignments. |
+
+### Observed runtime and requirement coverage
+
+Evidence labels: SCREEN_OBSERVED = operator-supplied screenshot or pasted grid inspected; ARTIFACT_INSPECTED = local document bytes/text inspected; USER_REPORTED = operator report; UNKNOWN = not independently established. An Action Output success is not automatically a complete rubric pass.
+
+| Item | Result and evidence | Remaining qualification |
+|---|---|---|
+| Q0 | Private pre-change SQL dump required; document asserts created. | Actual export completion, file bytes and restore not observed. A new post-change export does not retroactively establish Q0. |
+| Q1 | Workbench model/EER tabs visible; earlier conversation reports diagram/PDF exported. | Actual PDF existence, content, readability and submission not independently checked. |
+| Q2 | SCREEN_OBSERVED: one INSERT affected; lookup for exact lowercase required lab ID returned one row. ARTIFACT_INSPECTED: final answer lists 11 explicit writable fields, excluding created. | Full live column-by-column result and generated created timestamp unavailable in this closeout; no claim of exact value or independent full-field verification. |
+| Q3 | SCREEN_OBSERVED: generated IDs 21275 and 21276; duplicate execution produced two orders with two items each. Recovery deleted two child rows and one duplicate parent (21276); final join returned retained order 21275 with item IDs 1,2, quantity 1 each, under required lab user. | Four original answer statements preserved in Word, not recovery deletes. Earlier zero-order preflight plus removal and final join support one retained order. No replay. |
+| Q4 | SCREEN_OBSERVED: seven-column four-table INNER JOIN returned 77,719 rows after client limit removed. | Repeated reads consistent; no result-row data published. |
+| Q5 | SCREEN_OBSERVED: four-column LEFT JOIN anti-join returned 157,351 rows, with NULL order IDs in displayed sample. | Full result set not copied to Git. |
+| Q6 | SCREEN_OBSERVED: target column previously absent; FL exists; 19,055 matched and changed by UPDATE. Session safe-updates initially 1, temporarily set 0 then restored to 1; COMMIT success. Both state columns VARCHAR(2), latin1_swedish_ci, referenced state is PRI. | Aggregate total/count result tab not shown; UPDATE matched/changed count observed. Worksheet two statements exclude execution scaffolding. |
+| Q7 | SCREEN_OBSERVED: ALTER TABLE add FK succeeded, 19,055 records, 0 duplicates/warnings; metadata query returned one matching row. | Exact metadata cell values not shown; successful constraint DDL observed. |
+| Q8 | SCREEN_OBSERVED: 260 rows; execution 0.062 s, fetch 0.000 s; no firstName index in five existing indexes. | One observed baseline, not a controlled benchmark. |
+| Q9 | SCREEN_OBSERVED: CREATE INDEX succeeded (8.875 s); index idx_users_firstName, Non_unique=1, BTREE, visible, firstName. | Repeat CREATE rejected with 1061, not a second index. |
+| Q10 | SCREEN_OBSERVED: identical SELECT returned 260 rows; displayed execution/fetch 0.000/0.000 s. | Below display precision, not literal zero; no exact speedup, percent, or generalized performance claim. |
+| Q11 | SCREEN_OBSERVED: DROP INDEX successful, no warnings; targeted SHOW INDEX result grid empty. | Temporary index removed; existing unrelated indexes not targeted; full post-index inventory not recaptured. |
+| Q12 | SCREEN_OBSERVED: 1,800 rows returned with no client limit; alphabetic regex chosen for literal letters requirement. | Separate COUNT result grid not shown; LIKE-vs-REGEXP equivalence not tested. Final Word records 1,800, consistent with observed Action Output. |
+
+### Execution errors and process refinement
+
+| Event | Evidence and resolution | Preventive control |
+|---|---|---|
+| Lab 1 literal mismatch | Earlier source/drafts proved substitution; reported -3. Lab 2 document and lookup preserve required lowercase literal. | Extract exact requirement atoms, check both answer and live state, never personalize fixed identifiers. |
+| Lab 2 Q3 replay | Action Output and four-row join proved two identical newly created orders. Scoped child-first cleanup retained first order; two rows verified. Root cause of repeated invocation not established. | Explicit one-click instructions alone were insufficient. Before each mutating batch check actual state; use one selected statement/batch and wait for completion, stop on error; if uncertain do read-only postcondition checks, never blindly retry. Prefer transaction + bounded verified DML when possible. |
+| Client row cap | Q4/Q5 initially returned 1,000 each; toolbar changed to Don't Limit; counts 77,719 and 157,351. | Check result-limit configuration before ALL-row queries and keep it consistent for comparisons; distinguish client cap from SQL correctness. |
+| Q9 replay / 1061 | First CREATE succeeded; next attempt rejected duplicate key name, original index preserved. Q10 measured after first successful CREATE. | Separate writes from verification; inspect index existence before retry, drop only the lab-created index after capturing timing. |
+| Evidence gaps in completion statement | Final worksheet states Q0 dump and Q1 export done; this review has not inspected either file. Earlier AI declared 100% questions addressed, not 100% verified or awarded. | Treat submission-ready as a separate gate; correct unsupported assertions if export/PDF not actually completed, and retain receipts. |
+| Initial repo lookup | AscendenceAgent007 academic archive was mistakenly inspected before exact Quasar context recovered. Correct active branch is AscendenceAgent/FSO-assignment. | Resolve repository and branch first, verify live refs and preserve separation; no cross-repo merge. |
+
+### Key insights / next iteration
+
+- Pattern fidelity, SQL validity and preservation are independent tests. Exact literal and four-statement Q3 were preserved in the document; successful execution alone would not have caught the duplicate.
+- Postcondition-first recovery prevents replay. Read-only queries may be repeated; DML/DDL may not be blindly replayed. Capture generated ID once within the same session; the historical ID is evidence, not a constant for new assignments.
+- Whole-table UPDATE is legitimate only within this explicitly authorized lab scope; validate state lookup, compatible columns/collation and referenced key, restore session setting, commit. Do not globally disable safeguards or FK checks.
+- Timing: matching 260-row output and reduced displayed duration support this specific observation. The 0.000 s display does not establish an exact duration, speedup ratio, controlled repeatability or general benchmark.
+- Keep diagnostic SQL, corrections and safety settings outside the graded answer count. Preserve original source and past checkpoint; final worksheet should correspond to retained state, not duplicate attempt.
+- Q12 used an alphabetic regex rather than wildcard-only LIKE; exact match count observed, but pedagogical preference and alternative predicate equivalence are unverified. Do not manufacture agreement.
+- Measurement: 13/13 numbered requirements mapped; Q2–Q12 have SQL execution evidence (11/12 graded questions, not full rubric verification). Q3 and Q9 replay failures explicitly recorded; Q4/Q5 client truncation corrected. No unbiased first-attempt rate, comparative efficiency study, or >=80% demonstrated general reliability established.
+
+### Artifact and completion boundary
+
+Local legacy Word document named Dulsky_IDBLab2_Completed.doc (23,040 bytes; SHA-256 cca9b20b3bed2d613136f3b32bf83729941cd6e9de6f97a4c51aeb23ec1ad9af) inspected using file signature and text extraction in this closeout. All numbered prompts and answer sections present; Q2 exact literal, Q3 four statements/retained ID, Q6 two statements, Q8/Q10 identical SELECT/times, Q12 count match the observed evidence within stated limits. Prior assistant reported visual inspection; not repeated here. The file itself, raw database records, password values, instructor worksheet, PDF, SQL exports and private attachment links are excluded from this public branch.
+
+Only the completed Word worksheet and unzipped EER PDF are submitted to LMS. Keep the Lab 1 backup unchanged. If not already done, create a separate actual post-Lab-2 self-contained SQL dump (suggested name Dulsky_IDBLab2_Final.sql) with structure/data, schema and needed routines/triggers per available settings; verify export success and file size, optionally test restore in isolation, never overwrite working database. Confirm original pre-change backup separately. No dump is submitted for Lab 2.
+
+**Next AI/operator:** Do not restart Lab 2, recreate the order, recreate the FK or recreate the dropped index. Check the EER PDF and actual backup files; reconcile document claims if Q0/Q1 are not done, then student reviews and submits only the two required files and records receipt/feedback. For the next lab, inspect actual restored database/schema first; previous observed numbers are not expected constants. No LMS upload, backup completion, restore validation or grade has been verified by this closeout.
+
+See the companion [ADR](ADR_IDB_Lab2_Requirement_Fidelity.md) for the updated execution decision. This dated entry supersedes the preparation-only status above without deleting historical evidence.
