@@ -1,5 +1,12 @@
 # FSO coordination — active task and AI handoff
 
+## CURRENT CHECKPOINT — 2026-11-30 / IDB Lab 2
+
+**Status:** Q2–Q12 SQL execution evidenced; final Word artifact inspected; pre-change backup, EER PDF, post-change backup and LMS receipt/grade not independently verified. The previous Lab 1 dispatches below are historical, not active orders. For "relook" during Lab 2, read the dated closeout in [Lab 2 key insights](Lab2/IDB_Lab2_Key_Insights.md) and its [ADR](Lab2/ADR_IDB_Lab2_Requirement_Fidelity.md); do not replay any mutation. Next action is local artifact verification and student-controlled submission. The detailed 5Ws, outcomes, recovery events and process changes live in those existing files rather than a duplicate report. No change to other branches.
+
+---
+
+
 **As of:** 2026-11-25 | **Task:** IDB Activity 1.2 / Lab 1 | **Status:** IN PROGRESS; D-008 final gate observed PASS; COMMIT, final export, Word and submission pending evidence.
 **Use:** [coordination ADR](../docs/adr/0002-fso-coordination.md) · [existing branch handoff](FSO-ASSIGNMENT-HANDOFF.md).
 This is a branch-local coordination record, not a merged academic archive.
