@@ -100,3 +100,8 @@ Status: Q2–Q12 SQL execution observed via returned Workbench evidence; closeou
 ### Next action
 
 No replay of Q2–Q12. Verify local backup files and EER PDF, reconcile unsupported completion wording if needed, then student reviews and submits only required Word/PDF and captures receipt. For later labs, inspect current restored schema and source constraints before deriving commands. Actual general reliability, grade, and restore test remain unknown. Preserve this evidence as a historical case rather than an executable fixture.
+
+
+## Canonical MySQL protocol
+
+For subsequent execution and independent acceptance, use [ADR-0003](../../docs/adr/0003-mysql-execution-and-verification.md). Latest Lab 2 verification and open items are in the [case evidence](IDB_Lab2_Key_Insights.md#2026-11-30--independent-closeout-audit). This case-specific ADR retains historical decisions; no replay is authorized.

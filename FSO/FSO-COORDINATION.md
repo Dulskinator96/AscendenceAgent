@@ -1,5 +1,13 @@
 # FSO coordination — active task and AI handoff
 
+## CURRENT CHECKPOINT — 2026-11-30 / IDB Lab 2 independent audit
+
+**Status:** Q2–Q12 execution evidenced; final Word inspected; latest Q6 aggregate independently confirms all orders populated. Remaining: Q2 exact full column/value verification, Q12 alternative-predicate result/set comparison, actual Q0 backup, EER PDF, post-change export, submission and grade. See [Lab 2 evidence and latest audit](Lab2/IDB_Lab2_Key_Insights.md#2026-11-30--independent-closeout-audit) and [case ADR](Lab2/ADR_IDB_Lab2_Requirement_Fidelity.md). The canonical reusable operating protocol is [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md). No replay of completed mutations. Next: read-only verification and local artifact inspection, then student-controlled submission. **Every older dispatch below is historical and inactive, including any legacy ACTIVE/CURRENT labels.** The dated evidence stays in the case file; no duplicate report or other branch edits.
+
+---
+
+## HISTORICAL CHECKPOINTS — retained for provenance, not executable orders
+
 ## CURRENT CHECKPOINT — 2026-11-30 / IDB Lab 2
 
 **Status:** Q2–Q12 SQL execution evidenced; final Word artifact inspected; pre-change backup, EER PDF, post-change backup and LMS receipt/grade not independently verified. The previous Lab 1 dispatches below are historical, not active orders. For "relook" during Lab 2, read the dated closeout in [Lab 2 key insights](Lab2/IDB_Lab2_Key_Insights.md) and its [ADR](Lab2/ADR_IDB_Lab2_Requirement_Fidelity.md); do not replay any mutation. Next action is local artifact verification and student-controlled submission. The detailed 5Ws, outcomes, recovery events and process changes live in those existing files rather than a duplicate report. No change to other branches.

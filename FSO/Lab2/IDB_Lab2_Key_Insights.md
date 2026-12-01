@@ -201,3 +201,12 @@ Only the completed Word worksheet and unzipped EER PDF are submitted to LMS. Kee
 **Next AI/operator:** Do not restart Lab 2, recreate the order, recreate the FK or recreate the dropped index. Check the EER PDF and actual backup files; reconcile document claims if Q0/Q1 are not done, then student reviews and submits only the two required files and records receipt/feedback. For the next lab, inspect actual restored database/schema first; previous observed numbers are not expected constants. No LMS upload, backup completion, restore validation or grade has been verified by this closeout.
 
 See the companion [ADR](ADR_IDB_Lab2_Requirement_Fidelity.md) for the updated execution decision. This dated entry supersedes the preparation-only status above without deleting historical evidence.
+
+
+## 2026-11-30 — independent closeout audit
+
+Operator-provided Workbench screenshot, Action Output rows 83–88 (local 20:39:50–51): SHOW COLUMNS FROM users returned 12 rows; case-sensitive required-ID lookup returned one row; predicate comparison query executed successfully and returned one aggregate row (values not visible); final aggregate grid explicitly shows 19,055 total orders and 19,055 updated orders with the required state. Q6 full-table population is now independently confirmed. This supersedes the earlier Q6 qualification.
+
+Final Word Q2 was re-read: 11 explicitly supplied columns, excluding created. Combined with 12 live columns and one exact-ID row, this is strong evidence; the actual full column names and created timestamp/non-null status have not been seen in the current screenshot, so complete name-by-name and value verification is open. Do not claim a verified timestamp from the row count. Q12 remains 1,800 observed regex matches; the comparison result cells are not visible. Equal counts alone would not establish identical membership unless set difference is also checked. Q0 backup, Q1 PDF inspection, post-change export, submission and grade remain unverified. Word assertions about Q0/Q1 require actual artifact confirmation or correction. No SQL mutations authorized or performed in this audit. No guaranteed score or statistical probability is established.
+
+Canonical reusable MySQL operating rules: [ADR-0003](../../docs/adr/0003-mysql-execution-and-verification.md). This case file remains the single location for detailed Lab 2 observations and 5Ws. Next: inspect the existing local backup/PDF and complete narrow read-only Q2/Q12 verification; no replay of lab writes.
