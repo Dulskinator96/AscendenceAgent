@@ -2,11 +2,17 @@
 
 **Document deliverable policy:** [ADR-0004 — Document formatting and template preservation](../docs/adr/0004-document-format-preservation.md) is mandatory for instructor-supplied documents. Apply alongside [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md). This policy does not activate queued assignments.
 
-## QUEUED — Lab 3 (owner-directed hold; not an active dispatch)
+## CURRENT CHECKPOINT — 2026-12-02 / IDB Lab 3 activated
+
+Owner reports Lab 2 earned 100%; grade receipt not independently inspected. Lab 3 is now active, due December 2 at 23:59 EST. Original worksheet received. Read [Lab 3 intake and activation](Lab3/IDB_Lab3_Key_Insights.md), [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md) and [format ADR-0004](../docs/adr/0004-document-format-preservation.md). First gate: read-only schema and vehicle baseline verification; no schema mutations until current evidence is reviewed. Preserve all prior lab data and original document formatting. No Lab 3 SQL execution or submission verified yet. Older checkpoints are history only; no replay of Lab 2.
+
+---
+
+## HISTORICAL — Lab 3 intake hold (superseded by activation)
 
 [Lab 3 intake and continuity checkpoint](Lab3/IDB_Lab3_Key_Insights.md) records Activity 2.2, due December 2, 2026 at 23:59 EST, course weight 10%. Await explicit owner activation and the original worksheet. No research, SQL, setup, or assignment execution yet. Use [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md) when authorized. This queued item does not replace the existing Lab 2 closeout checkpoint.
 
-## CURRENT CHECKPOINT — 2026-11-30 / IDB Lab 2 independent audit
+## HISTORICAL — 2026-11-30 / IDB Lab 2 independent audit
 
 **Status:** Q2–Q12 execution evidenced; final Word inspected; latest Q6 aggregate independently confirms all orders populated. Remaining: Q2 exact full column/value verification, Q12 alternative-predicate result/set comparison, actual Q0 backup, EER PDF, post-change export, submission and grade. See [Lab 2 evidence and latest audit](Lab2/IDB_Lab2_Key_Insights.md#2026-11-30--independent-closeout-audit) and [case ADR](Lab2/ADR_IDB_Lab2_Requirement_Fidelity.md). The canonical reusable operating protocol is [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md). No replay of completed mutations. Next: read-only verification and local artifact inspection, then student-controlled submission. **Every older dispatch below is historical and inactive, including any legacy ACTIVE/CURRENT labels.** The dated evidence stays in the case file; no duplicate report or other branch edits.
 
