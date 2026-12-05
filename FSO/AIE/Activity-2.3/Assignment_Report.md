@@ -3,7 +3,7 @@
 **Course:** Artificial Intelligence (AIE), Week 2. **Date:** December 2026.
 **Selected project:** Intelligent Computer Diagnostic Assistant.
 
-## Part 1 — Three Initial Project Ideas
+## Initial Project Ideas
 
 ### Idea 1 — Intelligent Computer Diagnostic Assistant
 An interactive troubleshooting assistant for internet, computer performance, Python environment and application-startup problems. A predefined menu selects a problem category; IF–THEN rules ask one focused yes/no question and return a safe, explainable recommendation.
@@ -14,10 +14,10 @@ A system that recommends attacking, defending or resource gathering based on a s
 ### Idea 3 — Local AI Model Selection Advisor
 A system that recommends broad categories of locally hosted AI models based on the user's hardware and intended task. IF resource information is missing, THEN request details; ELSE IF estimated memory requirements exceed hardware capacity, THEN suggest a smaller configuration; ELSE recommend a suitable class of model. It would not pretend to benchmark real models.
 
-### Selected Idea and Justification
+## Project Selection and Justification
 I selected the Intelligent Computer Diagnostic Assistant because it addresses common, practical technical problems and makes the reasoning behind each recommendation understandable. The project also demonstrates the difference between explicit expert-system rules and machine-learning predictions, while letting me test clearly defined conditions without paid tools or external libraries.
 
-## Part 2 — IF–THEN Rule Specification
+## System Design and Decision Logic
 
 Input is a selected issue (1–4) followed by a yes/no answer. Convert the answer to lowercase and remove spaces. **Validation precedes diagnosis.**
 
@@ -36,7 +36,7 @@ Input is a selected issue (1–4) followed by a yes/no answer. Convert the answe
 
 Four mutually exclusive diagnostic categories each have two explicitly defined branches. No diagnosis is learned from data; no system settings are modified.
 
-## Part 3 — Python Implementation
+## Implementation
 
 The files `diagnostic_assistant.py`, `requirements.txt`, and `test_diagnostic_assistant.py` are included in this directory. The `main()` function prompts the user using `input()`, `follow_up()` selects the yes/no question, and `recommend()` uses Python `if`/`elif`/`else` conditions to return a rule ID and the output message. Comments explain rule precedence and the fallback. No third-party packages are needed.
 
@@ -47,9 +47,9 @@ python3 diagnostic_assistant.py
 python3 -m unittest -v
 ```
 
-## Part 4 — Observed Test Results
+## Test Results
 
-These cases were executed against the submitted Python code in a separate Linux container (not yet independently rerun on the student's WSL machine).
+These cases were executed against the submitted Python code in a separate Linux container (not yet independently rerun on the local WSL workstation).
 
 | Case | User input | Observed rule | Actual output |
 |---|---|---|---|
@@ -58,9 +58,9 @@ These cases were executed against the submitted Python code in a separate Linux 
 | 3 | Issue 3, yes | `PY-1` | Use python3 --version inside Ubuntu; verify the terminal is connected to WSL. |
 | 4 (negative) | Issue 4, maybe | `VALIDATION` | Please answer yes or no. |
 
-Automated `unittest`: **3 test methods passed**, including assertions covering **8 distinct valid rule branches** and both invalid-input and unsupported-issue fallbacks. The tests were run in the assistant's Linux environment; WSL-local reproduction and LMS instructor grading remain unverified.
+Automated `unittest`: **3 test methods passed**, including assertions covering **8 distinct valid rule branches** and both invalid-input and unsupported-issue fallbacks. The tests were run in a separate Linux test environment; WSL-local reproduction and LMS instructor grading remain unverified.
 
-## Part 5 — Reflection (~326 words)
+## Reflection
 
 My project is a rule-based computer diagnostic assistant. The program asks a user to choose a technical problem, then asks one follow-up question about that specific situation. Python conditionals select a recommendation from a predefined set of rules. For example, if a user selects an internet connection problem and says the device is not connected to a network, the assistant recommends checking Wi-Fi or Ethernet. Each response includes a rule identifier so the user can see which decision was applied. The program does not inspect or modify the computer, so its recommendations remain educational guidance rather than automatic repairs.
 
