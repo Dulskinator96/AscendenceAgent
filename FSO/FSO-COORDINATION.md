@@ -2,7 +2,11 @@
 
 **Document deliverable policy:** [ADR-0004 — Document formatting and template preservation](../docs/adr/0004-document-format-preservation.md) is mandatory for instructor-supplied documents. Apply alongside [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md). This policy does not activate queued assignments.
 
-## CURRENT CHECKPOINT — 2026-12-02 / IDB Lab 3 activated
+## CURRENT CHECKPOINT — 2026-12-13 / IDB Lab 6 closeout
+
+Activity 3.5, due December 14 at 23:59 EST (10% course weight). All five SQL requirements have owner-supplied execution evidence; required deletion committed. Q1 12 groups; Q2 11,605 vehicles and 90,867 dependent rows removed, zero four-cylinder vehicles remain; Q3 48/48 matched; Q4 5/5 sampled totals matched; Q5 one procedure result matched independent counts. Final private native DOC prepared under formatting ADR-0004. See [Lab 6 execution evidence and key insights](Lab6/IDB_Lab6_Key_Insights.md). Submission and instructor grade remain unverified. Next: student-controlled LMS submission; do not replay mutations. All older checkpoints and dispatches are historical and inactive, regardless of their original labels.
+
+## HISTORICAL CHECKPOINT — 2026-12-02 / IDB Lab 3 activated
 
 Owner reports Lab 2 earned 100%; grade receipt not independently inspected. Lab 3 is now active, due December 2 at 23:59 EST. Original worksheet received. Read [Lab 3 intake and activation](Lab3/IDB_Lab3_Key_Insights.md), [MySQL ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md) and [format ADR-0004](../docs/adr/0004-document-format-preservation.md). First gate: read-only schema and vehicle baseline verification; no schema mutations until current evidence is reviewed. Preserve all prior lab data and original document formatting. No Lab 3 SQL execution or submission verified yet. Older checkpoints are history only; no replay of Lab 2.
 
