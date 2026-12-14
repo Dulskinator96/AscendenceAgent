@@ -10,6 +10,10 @@ Owner reports Activities 3.2 and 3.3 complete, pending feedback. [AIE Week 3 key
 
 [Final exam study insights](FinalExam/IDB_Final_Exam_Study_Insights.md) captures the privately supplied orientation deck's critical requirements, setup baselines, grading risks and SQL study priorities. This is not a new active assignment dispatch. IDB Lab 6 closeout is retained as historical evidence; no exam import, answer generation, submission, or other work authorized. Confirm current LMS and permitted-assistance rules before any actual assessment.
 
+## IDB Lab 6 — graded feedback (2026-12-14)
+
+Owner-supplied LMS: submitted December 13 at 21:11 EST, grade 95/100; instructor deducts five points for Q5 missing OUT parameters despite correct displayed results. [Lab 6 feedback and root cause](Lab6/IDB_Lab6_Key_Insights.md#2026-12-14--actual-instructor-feedback-and-originating-cause-analysis). [ADR-0003](../docs/adr/0003-mysql-execution-and-verification.md#routine-interface-gate--lab-6-instructor-feedback-2026-12-14) now includes independent routine interface verification. No replay, correction to submitted artifact or database mutation authorized. AIE closeout remains current; exam study remains study only.
+
 ## HISTORICAL CHECKPOINT — 2026-12-13 / IDB Lab 6 closeout
 
 Activity 3.5, due December 14 at 23:59 EST (10% course weight). All five SQL requirements have owner-supplied execution evidence; required deletion committed. Q1 12 groups; Q2 11,605 vehicles and 90,867 dependent rows removed, zero four-cylinder vehicles remain; Q3 48/48 matched; Q4 5/5 sampled totals matched; Q5 one procedure result matched independent counts. Final private native DOC prepared under formatting ADR-0004. See [Lab 6 execution evidence and key insights](Lab6/IDB_Lab6_Key_Insights.md). Submission and instructor grade remain unverified. Next: student-controlled LMS submission; do not replay mutations. All older checkpoints and dispatches are historical and inactive, regardless of their original labels.
